@@ -46,7 +46,7 @@ body {
 .contact-hero {
     position: relative;
     height: 70vh;
-    background: url(images/contact-banner.jpg) center/cover no-repeat;
+    background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvZqf26exo1KVIDdr7Xtv93VhgeNp4eJeUJEC0QxcBQA&s=10") center/cover no-repeat;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -59,9 +59,10 @@ body {
 }
 
 .hero-content {
+    border-radius: 20px;
     position: relative;
     text-align: center;
-    color: #020202;
+    color: #ffffff;
     animation: fadeUp 1s ease;
 }
 
@@ -199,14 +200,20 @@ textarea.form-control {
 }
 
 .faq-section {
-    background: #fff4f8;
+    background: #d1e793;
+    border-radius: 20px;
 }
 
-.faq-section h2 {
+.faq-section h2{
+    color: #556412;
     font-size: 40px;
     font-weight: 700;
 }
-
+.faq-section p{
+    color: #556412;
+    font-size: 20px;
+    font-weight: 700;
+}
 .accordion-item {
     border: none;
     border-radius: 15px;
