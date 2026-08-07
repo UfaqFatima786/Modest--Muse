@@ -120,7 +120,7 @@ function addToCart(product) {
     mainContent.innerHTML = `
     
         <h1 class="text-center productname mt-4">
-         Product Cart lets Continue Shopping
+         Product Cart Succssfully lets Continue Shopping
         </h1>
         <div class="card mt-4 p-4 shadow-lg mx-auto"
         style="max-width: 500px;
