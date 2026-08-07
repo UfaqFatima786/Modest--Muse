@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(135deg, #FFFFFF, #6B7A4E, #607026);
+    color: white;
+    min-height: 100vh;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    /* background-color: #865101;
+    border-radius: 20px;
+    box-shadow: #9aecbc; */
+    background: #3b460d;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.877);
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-link {
+    color: rgb(255, 255, 255);
+}
+
+.nav-link:hover {
+    cursor: pointer;
+    color: rgb(209, 209, 209);
+}
+
+.logo-1 {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+
+.abayacontainer {
+    border-radius: 20px;
+    background-color: #bcce6e;
+}
+
+.headingAbaya {
+    font-weight: 600;
+    background-color: #4e571c;
+    color: #e8f8ac;
+    width: 500px;
+    text-align: center;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: auto;
+    border: 2px solid rgb(208, 255, 0);
+    border-radius: 10px;
+    padding: 12px 20px;
+    transition: all .4s ease;
+}
+
+.headingAbaya:hover {
+    font-weight: 700;
+    background-color: #7c864e;
+    color: #494e17;
+    border: 2px solid rgb(67, 82, 2);
+    border-radius: 10px;
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.card-title {
+    color: #435501;
+}
+
+.text {
+    color: #acc065;
+}
+
+.card-img-top {
+    height: 500px;
+    border-radius: 20px;
+    border: 2px solid rgb(73, 85, 3);
+    transition: .3s ease;
+}
+
+.card-img-top:hover {
+    cursor: pointer;
+    border-radius: 20px;
+    border: 2px solid rgb(61, 112, 3);
+    /* transform: scale(1.08) rotate(1deg); */
+    transform: scale(1.02);
+}
+
+.btn {
+    color: #000000;
+    background-color: #7c973c;
+}
+
+.btn:hover {
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #4c8601;
+}
+
+.productname {
+    color: #000000;
+    font-weight: 700;
+}
+
+.card {
+    border: 2px solid #2f5202;
+    border-radius: 20px;
+    background-color: #e5f8b0;
+    transition: .3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.76);
+}
+
+.card:hover {
+    cursor: pointer;
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgb(126, 172, 1);
+}
+
+.card-title {
+    text-align: center;
+    font-weight: 700;
+}
+
+.text {
+    color: #8a9900;
+}
+
+.name {
+    background: #000000;
+    color: #ffffff;
+}
+
+
+
+.footer {
+    background: #3b460d;
+    color: #000000;
+    padding: 80px 0 20px;
+    position: relative;
+
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 40px;
+}
+
+.footer-box h2 {
+    color: #cef03a;
+    margin-bottom: 20px;
+    font-size: 40px;
+}
+
+.footer-box h3 {
+    margin-bottom: 20px;
+    color: #d8ff7e;
+}
+
+.footer-box p {
+    color: #ccc;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin: 15px 0;
+}
+
+.footer-box ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: .4s;
+}
+
+.footer-box ul li a:hover {
+    cursor: pointer;
+    color: #5e6b12;
+    padding-left: 8px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #222;
+    color: #fff;
+    text-decoration: none;
+    transition: .4s;
+}
+
+.social-icons a:hover {
+    background: #748f29;
+    transform: translateY(-8px) rotate(360deg);
+}
+
+.footer-box i {
+    color: #9eac24;
+    margin-right: 10px;
+}
+
+.footer hr {
+    margin: 50px 0 20px;
+    border-color: rgba(255, 255, 255, .1);
+}
+
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom span {
+    color: #98c927;
+}
+@media(max-width:992px) {
+    .navbar {
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media(max-width:576px) {
+
+    .footer {
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }}

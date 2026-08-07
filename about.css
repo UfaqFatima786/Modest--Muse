@@ -22,7 +22,7 @@ body {
     /* background-color: #865101;
     border-radius: 20px;
     box-shadow: #9aecbc; */
-    background-color: #2c5332;
+    background: #3b460d;
     border-radius: 20px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 
@@ -443,7 +443,7 @@ body {
 }
 
 .footer {
-    background: #556412;
+    background: #3b460d;
     color: #000000;
     padding: 80px 0 20px;
     position: relative;
