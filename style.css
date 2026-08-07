@@ -595,7 +595,6 @@ body {
     transform: translateY(-5px);
 }
 
-
 .best-sellers {
     background: #a4af5f;
     border-radius: 20px;
@@ -608,11 +607,10 @@ body {
     overflow: hidden;
     transition: .5s;
     box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
-
 }
 
 .seller-card:hover {
-
+cursor: pointer;
     transform: translateY(-10px);
 
     box-shadow: 0 20px 40px rgba(0, 0, 0, .15);

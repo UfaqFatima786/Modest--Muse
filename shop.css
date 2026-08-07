@@ -19,13 +19,9 @@ body {
 }
 
 .navbar {
-    /* background-color: #865101;
-    border-radius: 20px;
-    box-shadow: #9aecbc; */
     background: #3b460d;
     border-radius: 20px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.877);
-
     position: sticky;
     top: 0;
     z-index: 999;

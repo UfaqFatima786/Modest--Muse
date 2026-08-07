@@ -125,7 +125,7 @@ function addToCart(product) {
         <div class="card mt-4 p-4 shadow-lg mx-auto"
         style="max-width: 500px;
         border-radius: 15px;
-        background: #e0f7a1;">
+        background: #aec769;">
 
             <img src="${product.src}"
             class="card-img-top mx-auto my-5"

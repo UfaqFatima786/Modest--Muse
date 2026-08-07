@@ -229,7 +229,7 @@ textarea.form-control {
 
 .accordion-button:not(.collapsed) {
     background: #6b7c2e;
-    color: #fff;
+    color: #fcf5f5;
 }
 
 .accordion-button:focus {
