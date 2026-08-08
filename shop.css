@@ -42,6 +42,19 @@ body {
     border-radius: 50%;
 }
 
+#pointer {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(119, 189, 28);
+    box-shadow: rgb(67, 92, 9) 0px 0px 15px 10px;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+}
 
 .abayacontainer {
     border-radius: 20px;
@@ -234,6 +247,7 @@ body {
 .footer-bottom span {
     color: #98c927;
 }
+
 @media(max-width:992px) {
     .navbar {
         text-align: center;
@@ -257,4 +271,15 @@ body {
 
     .social-icons {
         justify-content: center;
-    }}
+    }
+}
+
+@media (max-width: 500px) {
+
+    .headingAbaya {
+        width: 90%;
+        font-size: 22px;
+        padding: 10px 15px;
+    }
+
+}
